@@ -20,20 +20,12 @@ export function Navbar() {
   return (
     <header className="sticky top-0 z-50 w-full border-b border-[#8A93A2]/20 bg-white/90 backdrop-blur-md">
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <Link href="/" className="flex items-center gap-3">
+        <Link href="/" className="flex items-center">
           <img
             src="/images/stepup-logo.jpg"
             alt="StepUp Career Solutions"
             className="h-12 w-auto rounded-md object-contain"
           />
-          <div className="hidden sm:block">
-            <span className="block font-[family-name:var(--font-montserrat)] text-lg font-extrabold tracking-tight text-[#0B2545]">
-              StepUp
-            </span>
-            <span className="block text-[10px] font-semibold uppercase tracking-[0.18em] text-[#C99700]">
-              Career Solutions
-            </span>
-          </div>
         </Link>
 
         <nav className="hidden items-center gap-7 md:flex">
