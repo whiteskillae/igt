@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #0B2545;
+  --gold: #C99700;
+  --light-gold: #F7D06A;
+  --accent-blue: #1E5AA8;
+  --light-blue: #E6F1FF;
+  --neutral-grey: #8A93A2;
+  --off-white: #F4F7FB;
+  --white: #FFFFFF;
+}
+
+@layer base {
+  body {
+    background-color: var(--white);
+    color: #1e293b;
+    font-family: var(--font-open-sans), "Open Sans", ui-sans-serif, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-montserrat), "Montserrat", ui-sans-serif, system-ui, sans-serif;
+    color: var(--navy);
+  }
+}
+
+.grad-navy-blue {
+  background: linear-gradient(135deg, #0B2545 0%, #1E5AA8 100%);
+}
+
+.grad-gold {
+  background: linear-gradient(135deg, #C99700 0%, #F7D06A 100%);
+}
+
+.grad-navy-gold {
+  background: linear-gradient(135deg, #0B2545 0%, #C99700 100%);
+}
