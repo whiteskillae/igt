@@ -1,5 +1,5 @@
 /* ================================================================
-   IBREU GLOBAL TALENT — JS INTERACTIONS
+   STEPUP CAREER SOLUTIONS — JS INTERACTIONS
    ================================================================ */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -362,7 +362,7 @@ document.addEventListener('DOMContentLoaded', () => {
     
     // Auto-show WhatsApp button if it's an error or if data exists
     if (waData || type === 'error') {
-      let text = "Hi IBREU Team, I have an inquiry:\n" + (waData || "");
+      let text = "Hi StepUp Career Solutions Team, I have an inquiry:\n" + (waData || "");
       let waLink = `https://wa.me/${WA_NUMBER.replace('+', '')}?text=${encodeURIComponent(text)}`;
       waButtonHTML = `<a href="${waLink}" target="_blank" style="display:inline-flex; align-items:center; gap:8px; margin-top:10px; background:#25D366; color:#fff; padding:10px 16px; border-radius:6px; text-decoration:none; font-size:0.9rem; font-weight:600; font-family:var(--font-body); box-shadow:0 4px 12px rgba(37,211,102,0.3);"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M11.996 0c-6.627 0-12 5.373-12 12 0 2.112.548 4.103 1.517 5.845l-1.517 6.155 6.291-1.65c1.722.9 3.655 1.397 5.709 1.397 6.627 0 12-5.373 12-12s-5.373-12-12-12zm-4.464 7.202c.224-.045.45-.045.672-.045.334 0 .684.09.967.433.284.341.874 1.137.967 1.332.09.195.15.422.045.684s-.225.433-.375.617c-.15.185-.315.39-.45.541-.15.15-.315.315-.15.615.165.3.705 1.196 1.516 1.921.998.885 1.876 1.155 2.176 1.305.3.15.48.15.675 0s.54-.615.69-.825.315-.195.585-.09c.27.105 1.696.825 1.981.975.285.15.48.225.555.36s.075.645-.21 1.23c-.285.585-1.696 1.125-2.326 1.17s-1.276.045-3.056-.54c-1.78-.585-3.921-2.43-5.266-4.08-1.344-1.65-2.025-3.414-1.95-5.221C6.46 9.176 7.256 8.351 7.532 7.202z"/></svg> Send via WhatsApp</a>`;
     }
@@ -460,7 +460,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (!formData.get("subject")) {
         formData.set("subject", `New Inquiry from ${formData.get("name") || 'Web Lead'}`);
       }
-      formData.set("from_name", "IBREU Global Talent Portal");
+      formData.set("from_name", "StepUp Career Solutions Portal");
       
       // If there's an existing message, append the summary to it
       const existingMsg = formData.get("message") || "";

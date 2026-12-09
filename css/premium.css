@@ -1,12 +1,12 @@
 /* ================================================================
-   PREMIUM EFFECTS & OPTIMIZATIONS — IBREU Global Talent
+   PREMIUM EFFECTS & OPTIMIZATIONS — StepUp Career Solutions
    ================================================================ */
 
 /* Page Loader */
 .page-loader {
     position: fixed;
     top: 0; left: 0; width: 100vw; height: 100vh;
-    background: rgba(15, 15, 15, 0.85);
+    background: rgba(11, 37, 69, 0.92);
     backdrop-filter: blur(25px);
     -webkit-backdrop-filter: blur(25px);
     z-index: 99999;
@@ -33,20 +33,20 @@
 }
 
 .loader-logo {
-    color: #D4AF37;
+    color: #C99700;
     font-family: var(--font-heading);
     font-size: 2rem;
     font-weight: 800;
     letter-spacing: 2px;
     text-transform: uppercase;
-    text-shadow: 0 0 20px rgba(212, 175, 55, 0.5);
+    text-shadow: 0 0 20px rgba(201, 151, 0, 0.5);
 }
 
 .loader-spinner {
     width: 40px; height: 40px;
     border: 3px solid rgba(255, 255, 255, 0.1);
     border-radius: 50%;
-    border-top-color: #D4AF37;
+    border-top-color: #C99700;
     animation: spin 1s linear infinite;
 }
 
@@ -62,10 +62,10 @@
    SIDEBAR ENHANCEMENT
    ================================================================ */
 .sidebar {
-    background: rgba(18, 18, 18, 0.97);
+    background: rgba(11, 37, 69, 0.97);
     backdrop-filter: blur(30px);
     -webkit-backdrop-filter: blur(30px);
-    border-left: 1px solid rgba(212, 175, 55, 0.12);
+    border-left: 1px solid rgba(201, 151, 0, 0.2);
 }
 
 .sidebar-overlay.active {

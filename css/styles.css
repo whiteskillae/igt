@@ -1,38 +1,45 @@
 /* ---- GOOGLE FONTS ---- */
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
 
 /* ---- CSS VARIABLES ---- */
 :root {
-  --black:        #1A1A1A;
-  --black-soft:   #222222;
-  --black-card:   #252525;
-  --gold:         #D4AF37;
-  --gold-light:   #E8C84A;
-  --gold-dark:    #B8960C;
-  --red:          #C0392B;
-  --red-hover:    #A93226;
+  --navy:         #0B2545;
+  --navy-soft:    #10315C;
+  --navy-card:    #143A6B;
+  --black:        #0B2545;
+  --black-soft:   #10315C;
+  --black-card:   #143A6B;
+  --gold:         #C99700;
+  --gold-light:   #F7D06A;
+  --gold-dark:    #A37900;
+  --accent-blue:  #1E5AA8;
+  --light-blue:   #E6F1FF;
+  --red:          #1E5AA8;
+  --red-hover:    #0B2545;
   --white:        #FFFFFF;
-  --offwhite:     #FDF8F0;
-  --offwhite-2:   #F5F0E8;
-  --text-body:    #4A4A4A;
-  --text-muted:   #888888;
-  --text-white:   rgba(255,255,255,0.85);
-  --border-subtle: rgba(212,175,55,0.15);
-  --border-gold:   rgba(212,175,55,0.4);
-  --text-premium: #C5C5C5;
+  --offwhite:     #F4F7FB;
+  --offwhite-2:   #E6F1FF;
+  --text-body:    #334155;
+  --text-muted:   #8A93A2;
+  --text-white:   rgba(255,255,255,0.90);
+  --border-subtle: rgba(138,147,162,0.22);
+  --border-gold:   rgba(201,151,0,0.45);
+  --text-premium: #E6F1FF;
 
-  --grad-gold:    linear-gradient(135deg, #D4AF37 0%, #F0CD55 50%, #B8960C 100%);
-  --grad-dark:    linear-gradient(135deg, #1A1A1A 0%, #2D2D2D 100%);
-  --grad-hero:    linear-gradient(135deg, #111111 0%, #1A1A1A 40%, #0D0D0D 100%);
-  --grad-card:    linear-gradient(145deg, #252525 0%, #2A2A2A 100%);
-  --grad-section: linear-gradient(180deg, #FDF8F0 0%, #FFFFFF 100%);
+  --grad-gold:      linear-gradient(135deg, #C99700 0%, #F7D06A 100%);
+  --grad-navy-blue: linear-gradient(135deg, #0B2545 0%, #1E5AA8 100%);
+  --grad-navy-gold: linear-gradient(135deg, #0B2545 0%, #C99700 100%);
+  --grad-dark:      linear-gradient(135deg, #0B2545 0%, #1E5AA8 100%);
+  --grad-hero:      linear-gradient(135deg, #071930 0%, #0B2545 50%, #1E5AA8 100%);
+  --grad-card:      linear-gradient(145deg, #0B2545 0%, #143A6B 100%);
+  --grad-section:   linear-gradient(180deg, #E6F1FF 0%, #FFFFFF 100%);
 
-  --shadow-sm:    0 2px 8px rgba(0,0,0,0.08);
-  --shadow-md:    0 8px 24px rgba(0,0,0,0.12);
-  --shadow-lg:    0 16px 48px rgba(0,0,0,0.16);
-  --shadow-gold:  0 8px 32px rgba(212,175,55,0.25);
-  --shadow-red:   0 8px 32px rgba(192,57,43,0.35);
-  --shadow-card:  0 4px 20px rgba(0,0,0,0.4);
+  --shadow-sm:    0 2px 8px rgba(11,37,69,0.08);
+  --shadow-md:    0 8px 24px rgba(11,37,69,0.12);
+  --shadow-lg:    0 16px 48px rgba(11,37,69,0.16);
+  --shadow-gold:  0 8px 32px rgba(201,151,0,0.25);
+  --shadow-red:   0 8px 32px rgba(30,90,168,0.30);
+  --shadow-card:  0 4px 20px rgba(11,37,69,0.25);
 
   --radius-sm:    6px;
   --radius-md:    12px;
@@ -43,8 +50,8 @@
   --transition:   all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
   --transition-slow: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
 
-  --font-heading: 'Playfair Display', serif;
-  --font-body:    'Montserrat', sans-serif;
+  --font-heading: 'Montserrat', sans-serif;
+  --font-body:    'Open Sans', sans-serif;
 
   --nav-height:   85px;
   --section-pad:  clamp(60px, 10vw, 120px);

@@ -1,8 +1,8 @@
-# IBREU Global Talent - Premium Recruitment Portal
+# StepUp Career Solutions - Premium Recruitment Portal
 
 > **Engineering Excellence in Global Healthcare and Transportation Recruitment.**
 
-IBREU Global Talent is a high-performance, mobile-first web platform designed for international professionals seeking careers in the UAE and Australia. Built with a "Zero-Bloat" philosophy, it prioritizes speed, SEO, and premium aesthetics.
+StepUp Career Solutions is a high-performance, mobile-first web platform designed for international professionals seeking careers in the UAE and Australia. Built with a "Zero-Bloat" philosophy, it prioritizes speed, SEO, and premium aesthetics.
 
 ---
 
@@ -78,4 +78,4 @@ The platform utilizes a proprietary **Premium Glassmorphism Design System** defi
    The project is "ready-to-serve". No build step is required, ensuring maximum developer efficiency and zero dependency drift.
 
 ---
-*Developed with Precision by Antigravity AI for IBREU Global Talent.*
+*Developed with Precision by Antigravity AI for StepUp Career Solutions.*
