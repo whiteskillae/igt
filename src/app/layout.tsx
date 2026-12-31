@@ -1,38 +1,41 @@
-import type { Metadata } from "next";
-import { Montserrat, Open_Sans } from "next/font/google";
-import "./globals.css";
-import { Navbar } from "@/components/navbar";
-import { Footer } from "@/components/footer";
+import React from "react";
 
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  variable: "--font-montserrat",
-  weight: ["400", "500", "600", "700", "800"],
-});
-
-const openSans = Open_Sans({
-  subsets: ["latin"],
-  variable: "--font-open-sans",
-  weight: ["400", "500", "600", "700"],
-});
-
-export const metadata: Metadata = {
-  title: "StepUp Career Solutions | Your Career. Your Next Step.",
-  description:
-    "International recruitment & career solutions for Healthcare, Transport, and Skilled Professionals in the UAE and Australia.",
+export const metadata = {
+  title: "Service Suspended",
+  description: "This project is currently blocked and unavailable.",
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout() {
   return (
-    <html lang="en" className={`${montserrat.variable} ${openSans.variable}`}>
-      <body className="min-h-screen flex flex-col bg-white text-[#1e293b]">
-        <Navbar />
-        <main className="flex-1">{children}</main>
-        <Footer />
+    <html lang="en">
+      <body style={{
+        minHeight: "100vh",
+        display: "flex",
+        alignItems: "center",
+        justifyContent: "center",
+        background: "#0b0f19",
+        color: "#f8fafc",
+        fontFamily: "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+        padding: "24px",
+        margin: 0,
+        textAlign: "center",
+      }}>
+        <div style={{
+          maxWidth: "480px",
+          width: "100%",
+          padding: "40px 32px",
+          border: "1px solid #1e293b",
+          borderRadius: "16px",
+          background: "#111827",
+          boxShadow: "0 20px 50px rgba(0,0,0,0.45)",
+        }}>
+          <h1 style={{ fontSize: "1.75rem", marginBottom: "12px", color: "#f87171" }}>
+            Service Suspended
+          </h1>
+          <p style={{ fontSize: "1rem", lineHeight: 1.6, color: "#cbd5e1", margin: 0 }}>
+            This project is currently blocked and unavailable.
+          </p>
+        </div>
       </body>
     </html>
   );
